@@ -9,7 +9,7 @@
 *
 
 ## Usage Requirements
-*
+* The project shall have a command line interface
 *
 *
 
