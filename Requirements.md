@@ -1,3 +1,9 @@
 ## Blockchain Requirements
+*
+*
+*
 
 ## Currency Requirements
+*
+*
+*
