@@ -1,5 +1,5 @@
 ## Blockchain Requirements
-*
+* The project shall have a decentralized database (i.e. blockchain or similar)
 *
 *
 
@@ -19,6 +19,7 @@
 
 ## Usage Requirements
 * The project shall have a command line interface.
+* The project shall allow users to create nodes and seamlessly associate with the network.
 *
 *
 
